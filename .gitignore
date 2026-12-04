@@ -44,3 +44,9 @@ prisma/*.db-journal
 
 # local QA screenshots (not source)
 artifacts/
+
+# nested clone of the AUTOREEL ZEN studio (separate repo)
+/autoreel-zen/
+
+# generated Termux distribution archive (published to Drive, not source)
+/autoreel-zen-termux.tar.gz
